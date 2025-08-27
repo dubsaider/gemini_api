@@ -31,8 +31,8 @@
 ### 1. Клонирование репозитория:
 
 ```bash
-git clone <repository_url>
-cd <project_directory>
+git clone [<repository_url>](https://github.com/dubsaider/gemini_api.git)
+cd gemini_api
 ```
 
 ### 2. Создание и активация виртуального окружения (рекомендуется):
