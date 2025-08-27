@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    container_name: gemini_backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    command: >
+      sh -c "python manage.py makemigrations && configs:
+             python manage.py migrate &&
+             gunicorn --bind 0.0.0.0:8000 core.wsgi:application"

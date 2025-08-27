@@ -1,0 +1,5 @@
+BASE_SERVER_URL = "http://10.51.16.23:8000" 
+GENERATE_ENDPOINT_URL = f"{BASE_SERVER_URL}/generate"
+
+USER_ID: int = 1488
+PASSWORD: str = "password"
